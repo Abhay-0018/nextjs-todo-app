@@ -1,0 +1,148 @@
+/* TodoStats Component Styles */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.stat-card {
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.stat-card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.stat-content {
+  padding: 1rem;
+}
+
+.stat-flex {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stat-info {
+  flex: 1;
+}
+
+.stat-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--gray-600);
+  margin-bottom: 0.25rem;
+  transition: color 0.3s ease;
+}
+
+.dark .stat-label {
+  color: var(--gray-400);
+}
+
+.stat-value {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--gray-900);
+  transition: color 0.3s ease;
+}
+
+.dark .stat-value {
+  color: var(--gray-100);
+}
+
+.stat-percentage {
+  font-size: 0.75rem;
+  color: var(--gray-500);
+  margin-top: 0.25rem;
+  transition: color 0.3s ease;
+}
+
+.dark .stat-percentage {
+  color: var(--gray-400);
+}
+
+.stat-icon {
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-icon-blue {
+  background-color: var(--blue-50);
+}
+
+.dark .stat-icon-blue {
+  background-color: var(--blue-900);
+}
+
+.stat-icon-green {
+  background-color: var(--green-50);
+}
+
+.dark .stat-icon-green {
+  background-color: var(--green-900);
+}
+
+.stat-icon-yellow {
+  background-color: var(--yellow-50);
+}
+
+.dark .stat-icon-yellow {
+  background-color: var(--yellow-900);
+}
+
+.stat-icon-red {
+  background-color: var(--red-50);
+}
+
+.dark .stat-icon-red {
+  background-color: var(--red-900);
+}
+
+.icon-blue {
+  color: var(--blue-600);
+}
+
+.dark .icon-blue {
+  color: var(--blue-400);
+}
+
+.icon-green {
+  color: var(--green-600);
+}
+
+.dark .icon-green {
+  color: var(--green-400);
+}
+
+.icon-yellow {
+  color: var(--yellow-600);
+}
+
+.dark .icon-yellow {
+  color: var(--yellow-400);
+}
+
+.icon-red {
+  color: var(--red-600);
+}
+
+.dark .icon-red {
+  color: var(--red-400);
+}
+
+@media (min-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+} 

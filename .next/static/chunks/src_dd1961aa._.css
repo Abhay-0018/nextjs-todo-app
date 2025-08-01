@@ -1,0 +1,1068 @@
+/* [project]/src/components/ui/Card.css [app-client] (css) */
+.card {
+  border: 1px solid var(--gray-100);
+  background-color: #fff;
+  border-radius: .75rem;
+  transition: all .2s ease-in-out;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .1), 0 1px 2px rgba(0, 0, 0, .06);
+}
+
+.card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);
+}
+
+.card-header {
+  border-bottom: 1px solid var(--gray-100);
+  padding: 1.5rem;
+}
+
+.card-content {
+  padding: 1.5rem;
+}
+
+.card-error {
+  border-color: var(--red-200);
+  background-color: var(--red-50);
+}
+
+.card-loading {
+  background-color: #fff;
+}
+
+.card-footer {
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  background-color: rgba(255, 255, 255, .7);
+}
+
+/* [project]/src/components/TodoStats.css [app-client] (css) */
+.stats-grid {
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  display: grid;
+}
+
+.stat-card {
+  transition: box-shadow .2s ease-in-out;
+}
+
+.stat-card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .1);
+}
+
+.stat-content {
+  padding: 1rem;
+}
+
+.stat-flex {
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+}
+
+.stat-info {
+  flex: 1;
+}
+
+.stat-label {
+  color: var(--gray-600);
+  margin-bottom: .25rem;
+  font-size: .875rem;
+  font-weight: 500;
+}
+
+.stat-value {
+  color: var(--gray-900);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.stat-percentage {
+  color: var(--gray-500);
+  margin-top: .25rem;
+  font-size: .75rem;
+}
+
+.stat-icon {
+  border-radius: .5rem;
+  justify-content: center;
+  align-items: center;
+  padding: .75rem;
+  display: flex;
+}
+
+.stat-icon-blue {
+  background-color: var(--blue-50);
+}
+
+.stat-icon-green {
+  background-color: var(--green-50);
+}
+
+.stat-icon-yellow {
+  background-color: var(--yellow-50);
+}
+
+.stat-icon-red {
+  background-color: var(--red-50);
+}
+
+.icon-blue {
+  color: var(--blue-600);
+}
+
+.icon-green {
+  color: var(--green-600);
+}
+
+.icon-yellow {
+  color: var(--yellow-600);
+}
+
+.icon-red {
+  color: var(--red-600);
+}
+
+@media (min-width: 768px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1280px) {
+  .stats-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* [project]/src/components/AddTodo.css [app-client] (css) */
+.add-todo-card {
+  margin-bottom: 1.5rem;
+  transition: box-shadow .2s ease-in-out;
+}
+
+.add-todo-card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .1);
+}
+
+.add-todo-content {
+  padding: 1rem;
+}
+
+.add-todo-button {
+  width: 100%;
+  color: var(--gray-600);
+  border: 2px dashed var(--gray-200);
+  cursor: pointer;
+  background: none;
+  border-radius: .5rem;
+  justify-content: center;
+  align-items: center;
+  gap: .5rem;
+  padding: .75rem 1rem;
+  font-size: 1rem;
+  transition: all .2s ease-in-out;
+  display: flex;
+}
+
+.add-todo-button:hover {
+  color: var(--gray-900);
+  background-color: var(--gray-50);
+  border-color: var(--gray-300);
+}
+
+.add-todo-form {
+  flex-direction: column;
+  gap: 1rem;
+  display: flex;
+}
+
+.add-todo-input {
+  border: 1px solid var(--gray-200);
+  border-radius: .5rem;
+  outline: none;
+  width: 100%;
+  padding: .75rem 1rem;
+  font-size: 1rem;
+  transition: all .2s ease-in-out;
+}
+
+.add-todo-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, .1);
+}
+
+.add-todo-textarea {
+  border: 1px solid var(--gray-200);
+  resize: none;
+  border-radius: .5rem;
+  outline: none;
+  width: 100%;
+  padding: .75rem 1rem;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: all .2s ease-in-out;
+}
+
+.add-todo-textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, .1);
+}
+
+.add-todo-label {
+  color: var(--gray-700);
+  margin-bottom: .5rem;
+  font-size: .875rem;
+  font-weight: 500;
+  display: block;
+}
+
+.priority-buttons {
+  gap: .5rem;
+  display: flex;
+}
+
+.priority-button {
+  cursor: pointer;
+  background: none;
+  border: 1px solid;
+  border-radius: 9999px;
+  padding: .25rem .75rem;
+  font-size: .875rem;
+  font-weight: 500;
+  transition: all .2s ease-in-out;
+}
+
+.priority-button-low {
+  background-color: var(--green-100);
+  color: var(--green-600);
+  border-color: var(--green-200);
+}
+
+.priority-button-medium {
+  background-color: var(--yellow-100);
+  color: var(--yellow-600);
+  border-color: var(--yellow-200);
+}
+
+.priority-button-high {
+  background-color: var(--red-100);
+  color: var(--red-600);
+  border-color: var(--red-200);
+}
+
+.priority-button-inactive {
+  background-color: var(--gray-100);
+  color: var(--gray-600);
+  border-color: var(--gray-200);
+}
+
+.priority-button-inactive:hover {
+  background-color: var(--gray-200);
+}
+
+.add-todo-actions {
+  gap: .75rem;
+  padding-top: .5rem;
+  display: flex;
+}
+
+.submit-button {
+  background-color: var(--primary);
+  color: #fff;
+  cursor: pointer;
+  border: none;
+  border-radius: .5rem;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  gap: .5rem;
+  padding: .625rem 1rem;
+  font-weight: 500;
+  transition: all .2s ease-in-out;
+  display: flex;
+}
+
+.submit-button:hover:not(:disabled) {
+  background-color: var(--primary-hover);
+}
+
+.submit-button:disabled {
+  background-color: var(--gray-300);
+  cursor: not-allowed;
+}
+
+.cancel-button {
+  border: 1px solid var(--gray-200);
+  color: var(--gray-700);
+  cursor: pointer;
+  background: none;
+  border-radius: .5rem;
+  padding: .625rem 1rem;
+  font-weight: 500;
+  transition: all .2s ease-in-out;
+}
+
+.cancel-button:hover:not(:disabled) {
+  background-color: var(--gray-50);
+}
+
+.cancel-button:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+.add-todo-card-active {
+  border-color: var(--blue-200);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .1);
+}
+
+/* [project]/src/components/TodoItem.css [app-client] (css) */
+.todo-item-card {
+  margin-bottom: 1rem;
+  transition: all .2s ease-in-out;
+}
+
+.todo-item-card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .1);
+}
+
+.todo-item-card.completed {
+  opacity: .75;
+}
+
+.todo-item-content {
+  padding: 1rem;
+}
+
+.todo-item-edit-form {
+  flex-direction: column;
+  gap: 1rem;
+  display: flex;
+}
+
+.todo-item-input {
+  border: 1px solid var(--gray-200);
+  border-radius: .5rem;
+  outline: none;
+  width: 100%;
+  padding: .75rem;
+  font-size: 1rem;
+  transition: all .2s ease-in-out;
+}
+
+.todo-item-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, .1);
+}
+
+.todo-item-textarea {
+  border: 1px solid var(--gray-200);
+  resize: none;
+  border-radius: .5rem;
+  outline: none;
+  width: 100%;
+  padding: .75rem;
+  font-family: inherit;
+  font-size: 1rem;
+  transition: all .2s ease-in-out;
+}
+
+.todo-item-textarea:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, .1);
+}
+
+.todo-item-edit-label {
+  color: var(--gray-700);
+  margin-bottom: .5rem;
+  font-size: .875rem;
+  font-weight: 500;
+  display: block;
+}
+
+.todo-item-edit-priority, .todo-item-edit-actions {
+  gap: .5rem;
+  display: flex;
+}
+
+.todo-item-save-button {
+  background-color: var(--primary);
+  color: #fff;
+  cursor: pointer;
+  border: none;
+  border-radius: .5rem;
+  padding: .5rem 1rem;
+  font-size: .875rem;
+  font-weight: 500;
+  transition: all .2s ease-in-out;
+}
+
+.todo-item-save-button:hover {
+  background-color: var(--primary-hover);
+}
+
+.todo-item-cancel-button {
+  border: 1px solid var(--gray-200);
+  color: var(--gray-700);
+  cursor: pointer;
+  background: none;
+  border-radius: .5rem;
+  padding: .5rem 1rem;
+  font-size: .875rem;
+  font-weight: 500;
+  transition: all .2s ease-in-out;
+}
+
+.todo-item-cancel-button:hover {
+  background-color: var(--gray-50);
+}
+
+.todo-item-main {
+  align-items: flex-start;
+  gap: .75rem;
+  display: flex;
+}
+
+.todo-item-checkbox {
+  cursor: pointer;
+  background: none;
+  border: 2px solid;
+  border-radius: .25rem;
+  justify-content: center;
+  align-items: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: .25rem;
+  transition: all .2s ease-in-out;
+  display: flex;
+}
+
+.todo-item-checkbox.completed {
+  background-color: var(--success);
+  border-color: var(--success);
+  color: #fff;
+}
+
+.todo-item-checkbox.pending {
+  border-color: var(--gray-300);
+}
+
+.todo-item-checkbox.pending:hover {
+  border-color: var(--success);
+}
+
+.todo-item-check-icon {
+  width: .75rem;
+  height: .75rem;
+}
+
+.todo-item-content-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.todo-item-header {
+  align-items: center;
+  gap: .5rem;
+  margin-bottom: .25rem;
+  display: flex;
+}
+
+.todo-item-title {
+  font-size: 1.125rem;
+  font-weight: 500;
+  transition: all .2s ease-in-out;
+}
+
+.todo-item-title.completed {
+  color: var(--gray-500);
+  text-decoration: line-through;
+}
+
+.todo-item-title.pending {
+  color: var(--gray-900);
+}
+
+.todo-item-priority {
+  align-items: center;
+  gap: .25rem;
+  display: flex;
+}
+
+.todo-item-priority-icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.priority-badge {
+  border: 1px solid;
+  border-radius: 9999px;
+  padding: .125rem .5rem;
+  font-size: .75rem;
+  font-weight: 500;
+}
+
+.priority-badge-high {
+  background-color: var(--red-100);
+  color: var(--red-600);
+  border-color: var(--red-200);
+}
+
+.priority-badge-medium {
+  background-color: var(--yellow-100);
+  color: var(--yellow-600);
+  border-color: var(--yellow-200);
+}
+
+.priority-badge-low {
+  background-color: var(--green-100);
+  color: var(--green-600);
+  border-color: var(--green-200);
+}
+
+.todo-item-description-toggle {
+  color: var(--gray-600);
+  cursor: pointer;
+  background: none;
+  border: none;
+  align-items: center;
+  gap: .25rem;
+  font-size: .875rem;
+  transition: all .2s ease-in-out;
+  display: flex;
+}
+
+.todo-item-description-toggle:hover {
+  color: var(--gray-900);
+}
+
+.todo-item-description-text {
+  color: var(--gray-600);
+  margin-top: .5rem;
+  line-height: 1.6;
+}
+
+.todo-item-description-text.completed {
+  text-decoration: line-through;
+}
+
+.todo-item-footer {
+  justify-content: space-between;
+  align-items: center;
+  margin-top: .5rem;
+  display: flex;
+}
+
+.todo-item-dates {
+  color: var(--gray-500);
+  font-size: .75rem;
+}
+
+.todo-item-actions {
+  align-items: center;
+  gap: .5rem;
+  display: flex;
+}
+
+.todo-item-action-button {
+  color: var(--gray-500);
+  cursor: pointer;
+  background: none;
+  border: none;
+  border-radius: .5rem;
+  padding: .5rem;
+  transition: all .2s ease-in-out;
+}
+
+.todo-item-edit-button:hover {
+  color: var(--primary);
+  background-color: var(--blue-50);
+}
+
+.todo-item-delete-button:hover {
+  color: var(--danger);
+  background-color: var(--red-50);
+}
+
+.priority-icon-high {
+  color: var(--danger);
+}
+
+.priority-icon-medium {
+  color: var(--warning);
+}
+
+.priority-icon-low {
+  color: var(--success);
+}
+
+/* [project]/src/components/TodoList.css [app-client] (css) */
+.todo-list-container {
+  flex-direction: column;
+  gap: 1rem;
+  display: flex;
+}
+
+.search-filters-card {
+  margin-bottom: 1rem;
+}
+
+.search-filters-content {
+  padding: 1rem;
+}
+
+.search-filters-form {
+  flex-direction: column;
+  gap: 1rem;
+  display: flex;
+}
+
+.search-container {
+  position: relative;
+}
+
+.search-icon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--gray-400);
+  position: absolute;
+  top: 50%;
+  left: .75rem;
+  transform: translateY(-50%);
+}
+
+.search-input {
+  border: 1px solid var(--gray-200);
+  border-radius: .5rem;
+  outline: none;
+  width: 100%;
+  padding: .625rem 1rem .625rem 2.5rem;
+  font-size: 1rem;
+  transition: all .2s ease-in-out;
+}
+
+.search-input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, .1);
+}
+
+.filters-row {
+  flex-direction: column;
+  gap: 1rem;
+  display: flex;
+}
+
+.status-filter {
+  align-items: center;
+  gap: .5rem;
+  display: flex;
+}
+
+.filter-icon {
+  width: 1rem;
+  height: 1rem;
+  color: var(--gray-500);
+}
+
+.filter-buttons {
+  gap: .25rem;
+  display: flex;
+}
+
+.filter-button {
+  cursor: pointer;
+  background: none;
+  border: none;
+  border-radius: .5rem;
+  padding: .375rem .75rem;
+  font-size: .875rem;
+  font-weight: 500;
+  transition: all .2s ease-in-out;
+}
+
+.filter-button-active {
+  background-color: var(--blue-100);
+  color: var(--blue-600);
+  border: 1px solid var(--blue-200);
+}
+
+.filter-button-inactive {
+  color: var(--gray-600);
+}
+
+.filter-button-inactive:hover {
+  color: var(--gray-900);
+  background-color: var(--gray-100);
+}
+
+.sort-container {
+  align-items: center;
+  gap: .5rem;
+  display: flex;
+}
+
+.sort-label {
+  color: var(--gray-500);
+  font-size: .875rem;
+}
+
+.sort-select {
+  border: 1px solid var(--gray-200);
+  border-radius: .5rem;
+  outline: none;
+  padding: .375rem .75rem;
+  font-size: .875rem;
+  transition: all .2s ease-in-out;
+}
+
+.sort-select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, .1);
+}
+
+.sort-button {
+  color: var(--gray-500);
+  cursor: pointer;
+  background: none;
+  border: none;
+  border-radius: .25rem;
+  padding: .375rem;
+  transition: all .2s ease-in-out;
+}
+
+.sort-button:hover {
+  color: var(--gray-700);
+  background-color: var(--gray-100);
+}
+
+.results-summary {
+  color: var(--gray-600);
+  padding: 0 .5rem;
+  font-size: .875rem;
+}
+
+.todo-items-container {
+  flex-direction: column;
+  gap: 1rem;
+  display: flex;
+}
+
+.empty-state-card {
+  text-align: center;
+  padding: 2rem;
+}
+
+.empty-state-icon {
+  color: var(--gray-400);
+  margin-bottom: .75rem;
+}
+
+.empty-state-title {
+  color: var(--gray-900);
+  margin-bottom: .25rem;
+  font-size: 1.125rem;
+  font-weight: 500;
+}
+
+.empty-state-text {
+  color: var(--gray-500);
+}
+
+@media (min-width: 640px) {
+  .filters-row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+/* [project]/src/app/page.css [app-client] (css) */
+.home-page {
+  background: linear-gradient(135deg, var(--blue-50) 0%, var(--purple-50) 50%, var(--purple-50) 100%);
+  min-height: 100vh;
+  transition: background .3s;
+}
+
+.dark .home-page {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+}
+
+.home-container {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.home-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.header-icon {
+  background-color: var(--blue-600);
+  border-radius: .75rem;
+  padding: .75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .1);
+}
+
+.header-title {
+  color: var(--gray-900);
+  font-size: 2.25rem;
+  font-weight: 700;
+  transition: color .3s;
+}
+
+.dark .header-title {
+  color: var(--gray-100);
+}
+
+.header-description {
+  color: var(--gray-600);
+  max-width: 42rem;
+  margin: 0 auto;
+  font-size: 1.125rem;
+  transition: color .3s;
+}
+
+.dark .header-description {
+  color: var(--gray-400);
+}
+
+.header-badges {
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+  display: flex;
+}
+
+.badge {
+  border-radius: 9999px;
+  padding: .25rem .75rem;
+  font-size: .875rem;
+  font-weight: 500;
+}
+
+.badge-blue {
+  background-color: var(--blue-100);
+  color: var(--blue-600);
+}
+
+.badge-green {
+  background-color: var(--green-100);
+  color: var(--green-600);
+}
+
+.badge-purple {
+  background-color: var(--purple-100);
+  color: var(--purple-600);
+}
+
+.badge-yellow {
+  background-color: var(--yellow-100);
+  color: var(--yellow-600);
+}
+
+.error-card {
+  border-color: var(--red-200);
+  background-color: var(--red-50);
+  margin-bottom: 1.5rem;
+}
+
+.error-content {
+  padding: 1rem;
+}
+
+.error-flex {
+  align-items: center;
+  gap: .75rem;
+  display: flex;
+}
+
+.error-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: var(--red-600);
+  flex-shrink: 0;
+}
+
+.error-text {
+  flex: 1;
+}
+
+.error-title {
+  color: var(--red-900);
+  font-weight: 500;
+}
+
+.error-message {
+  color: var(--red-700);
+  font-size: .875rem;
+}
+
+.retry-button {
+  background-color: var(--red-100);
+  color: var(--red-800);
+  cursor: pointer;
+  border: none;
+  border-radius: .5rem;
+  align-items: center;
+  gap: .5rem;
+  padding: .375rem .75rem;
+  font-size: .875rem;
+  font-weight: 500;
+  transition: all .2s;
+  display: flex;
+}
+
+.retry-button:hover {
+  background-color: var(--red-200);
+}
+
+.loading-container {
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+  display: flex;
+}
+
+.loading-card {
+  padding: 2rem;
+}
+
+.loading-content {
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  display: flex;
+}
+
+.loading-spinner {
+  width: 2rem;
+  height: 2rem;
+  color: var(--blue-600);
+  animation: 1s linear infinite spin;
+}
+
+.loading-title {
+  color: var(--gray-900);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.loading-text {
+  color: var(--gray-600);
+  text-align: center;
+}
+
+.home-footer {
+  text-align: center;
+  margin-top: 4rem;
+}
+
+.footer-card {
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  background-color: rgba(255, 255, 255, .7);
+  transition: background-color .3s;
+}
+
+.dark .footer-card {
+  background-color: rgba(26, 26, 26, .8);
+}
+
+.footer-content {
+  padding: 1.5rem;
+}
+
+.footer-title {
+  color: var(--gray-900);
+  margin-bottom: .75rem;
+  font-size: 1.125rem;
+  font-weight: 600;
+  transition: color .3s;
+}
+
+.dark .footer-title {
+  color: var(--gray-100);
+}
+
+.features-grid {
+  color: var(--gray-600);
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  font-size: .875rem;
+  transition: color .3s;
+  display: grid;
+}
+
+.dark .features-grid {
+  color: var(--gray-400);
+}
+
+.feature-item {
+  align-items: center;
+  gap: .5rem;
+  display: flex;
+}
+
+.feature-dot {
+  border-radius: 50%;
+  width: .5rem;
+  height: .5rem;
+}
+
+.dot-blue {
+  background-color: var(--blue-500);
+}
+
+.dot-green {
+  background-color: var(--green-500);
+}
+
+.dot-purple {
+  background-color: var(--purple-500);
+}
+
+.dot-yellow {
+  background-color: var(--yellow-500);
+}
+
+.dot-red {
+  background-color: var(--red-500);
+}
+
+.dot-indigo {
+  background-color: var(--purple-600);
+}
+
+.footer-note {
+  color: var(--gray-500);
+  margin-top: 1rem;
+  font-size: .75rem;
+  transition: color .3s;
+}
+
+.dark .footer-note {
+  color: var(--gray-500);
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (min-width: 768px) {
+  .features-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/*# sourceMappingURL=src_dd1961aa._.css.map*/

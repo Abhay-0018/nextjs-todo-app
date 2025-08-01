@@ -1,0 +1,64 @@
+/* Card Component Styles */
+
+.card {
+  background-color: white;
+  border-radius: 0.75rem;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+  border: 1px solid var(--gray-100);
+  transition: all 0.2s ease-in-out;
+}
+
+.dark .card {
+  background-color: var(--gray-800);
+  border-color: var(--gray-700);
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.3), 0 1px 2px 0 rgba(0, 0, 0, 0.2);
+}
+
+.card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.dark .card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+}
+
+.card-header {
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--gray-100);
+}
+
+.dark .card-header {
+  border-bottom-color: var(--gray-700);
+}
+
+.card-content {
+  padding: 1.5rem;
+}
+
+/* Card variants */
+.card-error {
+  border-color: var(--red-200);
+  background-color: var(--red-50);
+}
+
+.dark .card-error {
+  border-color: var(--red-800);
+  background-color: var(--red-900);
+}
+
+.card-loading {
+  background-color: white;
+}
+
+.dark .card-loading {
+  background-color: var(--gray-800);
+}
+
+.card-footer {
+  background-color: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(4px);
+}
+
+.dark .card-footer {
+  background-color: rgba(26, 26, 26, 0.8);
+} 

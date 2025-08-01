@@ -1,0 +1,65 @@
+/* [project]/src/components/ui/Card.css [app-client] (css) */
+.card {
+  border: 1px solid var(--gray-100);
+  background-color: #fff;
+  border-radius: .75rem;
+  transition: all .2s ease-in-out;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .1), 0 1px 2px rgba(0, 0, 0, .06);
+}
+
+.dark .card {
+  background-color: var(--gray-800);
+  border-color: var(--gray-700);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .3), 0 1px 2px rgba(0, 0, 0, .2);
+}
+
+.card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .1), 0 2px 4px -1px rgba(0, 0, 0, .06);
+}
+
+.dark .card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, .4), 0 2px 4px -1px rgba(0, 0, 0, .3);
+}
+
+.card-header {
+  border-bottom: 1px solid var(--gray-100);
+  padding: 1.5rem;
+}
+
+.dark .card-header {
+  border-bottom-color: var(--gray-700);
+}
+
+.card-content {
+  padding: 1.5rem;
+}
+
+.card-error {
+  border-color: var(--red-200);
+  background-color: var(--red-50);
+}
+
+.dark .card-error {
+  border-color: var(--red-800);
+  background-color: var(--red-900);
+}
+
+.card-loading {
+  background-color: #fff;
+}
+
+.dark .card-loading {
+  background-color: var(--gray-800);
+}
+
+.card-footer {
+  -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
+  background-color: rgba(255, 255, 255, .7);
+}
+
+.dark .card-footer {
+  background-color: rgba(26, 26, 26, .8);
+}
+
+/*# sourceMappingURL=src_components_ui_Card_css_e59ae46c._.single.css.map*/
